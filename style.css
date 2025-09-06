@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Baumans&family=Irish+Grover&family=M+PLUS+Rounded+1c&family=Molengo&family=Space+Grotesk:wght@300..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Molengo", sans-serif;
+
+}
+body, html{
+    width: 100%;
+    height: 100%;
+}
+.header{
+    position: fixed;
+    height: 10vh;
+    width: 100%;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 7%;
+    z-index: 100;
+}
+.logo{
+    font-size: 60px;
+    font-family: "Baumans", serif;
+    text-decoration: none;
+    color: aliceblue;
+    animation: slideRight 1s ease;
+}
+.navbar{
+    font-size: 30px;
+    word-spacing: 45px;
+}
+.navbar a{
+    display: inline-block;
+    text-decoration: none;
+    transition: .3s;
+    color: aliceblue;
+    animation: slideTop 1s ease forwards;
+    animation-delay: calc(.1s * var(--i));
+}
+.navbar a:hover{
+    color: cyan;
+}
+.home{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url(https://image.lexica.art/full_webp/3a6b2968-2520-447e-869c-4e186a449ffe) no-repeat;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.home-content{
+    color: aliceblue;
+}
+.home-content h3{
+    font-size: 2.5vw;
+    font-weight: 600;
+    opacity: 0;
+    animation: slideBottom 1s ease forwards;
+    animation-delay: .7s;
+}
+.text{
+    color: cyan;
+}
+.home-content h1{
+    font-size: 5vw;
+    font-weight: 800;
+    opacity: 0;
+    animation: slideRight 1s ease forwards;
+    animation-delay: 1s;
+}
+.home-content p{
+    padding: 10px 0px;
+    opacity: 0;
+    animation: slideLeft 1s ease forwards;
+    animation-delay: 1s;
+}
+.home-sci{
+    padding: 15px 0px;
+}
+.home-sci a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 1.5vw;
+    border: 2px solid cyan;
+    border-radius: 50%;
+    color: cyan;
+    margin-right: 18px;
+    padding: 8px 7px;
+    transition: .5s ease;
+    opacity: 0;
+    animation: slideLeft 1s ease forwards;
+    animation-delay: calc(.2s * var(--i));
+    box-shadow: 0 0 1px cyan;
+}
+.home-sci a:hover{
+    color: black;
+    background: cyan;
+    box-shadow: 0 0 50px cyan;
+}
+.btn{
+    margin-top: 20px;
+}
+.btn-box{
+    text-decoration: none;
+    color: black;
+    background: cyan;
+    padding: 12px 20px;
+    border-radius: 30px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    box-shadow: 0 0 5px cyan,
+    0 0 25px cyan;
+}
+.btn-box:hover{
+    box-shadow: 0 0 5px cyan,
+    0 0 50px cyan, 0 0 100px cyan,
+    0 0 200px cyan;
+}
+.home-photo{
+    width: 28vw;
+    height: 27vw;
+    border-radius: 50%;
+    background: url(https://images.pexels.com/photos/1130626/pexels-photo-1130626.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1);
+    background-size: cover;
+    box-shadow: -20px 0 30px cyan,0 -20px 30px rgb(255, 0, 225),
+    20px 0 30px cyan,0 30px 40px rgb(255, 0, 225),
+    0 0 100px cyan,0 0 100px rgb(255, 0, 225);
+}
+
+@keyframes slideRight{
+    0%{
+        transform: translateX(-100px);
+        opacity: 0;
+    }
+    100%{
+        transform: translateX(0px);
+        opacity: 1;
+    }
+
+}
+@keyframes slideLeft{
+    0%{
+        transform: translateX(100px);
+        opacity: 0;
+    }
+    100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+@keyframes slideTop{
+    0%{
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+@keyframes slideBottom{
+    0%{
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
